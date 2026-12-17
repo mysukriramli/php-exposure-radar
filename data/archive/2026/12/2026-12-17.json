@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-17T13:35:01.939422+00:00",
+    "generated_at_utc": "2026-12-17T22:20:01.708464+00:00",
     "schema_version": "1.0.0",
     "target_ecosystem": "PHP Core & Packagist",
     "critical_advisory": "PHP2Shell (CVE-2026-109618, CVE-2026-109619)",
@@ -104,7 +104,7 @@
     },
     {
       "branch": "8.5",
-      "latest_version": "8.5.13",
+      "latest_version": "8.5.14",
       "is_eol": false,
       "is_vulnerable_to_php2shell": false,
       "is_vulnerable_to_cgi_injection": false,
@@ -116,7 +116,7 @@
     },
     {
       "branch": "8.4",
-      "latest_version": "8.4.28",
+      "latest_version": "8.4.29",
       "is_eol": false,
       "is_vulnerable_to_php2shell": false,
       "is_vulnerable_to_cgi_injection": false,
@@ -128,7 +128,7 @@
     },
     {
       "branch": "8.3",
-      "latest_version": "8.3.37",
+      "latest_version": "8.3.38",
       "is_eol": false,
       "is_vulnerable_to_php2shell": false,
       "is_vulnerable_to_cgi_injection": false,
@@ -140,7 +140,7 @@
     },
     {
       "branch": "8.2",
-      "latest_version": "8.2.36",
+      "latest_version": "8.2.37",
       "is_eol": false,
       "is_vulnerable_to_php2shell": false,
       "is_vulnerable_to_cgi_injection": false,
