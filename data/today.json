@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-20T21:49:04.654558+00:00",
+    "generated_at_utc": "2026-12-21T05:58:04.454918+00:00",
     "schema_version": "1.0.0",
     "target_ecosystem": "PHP Core & Packagist",
     "critical_advisory": "PHP2Shell (CVE-2026-109618, CVE-2026-109619)",
